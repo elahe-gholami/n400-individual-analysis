@@ -1,9 +1,0 @@
-{
-  "M0": "Fixed window",
-  "M1": "Latency adaptive",
-  "M01": "Combined omnibus",
-  "M2-P100": "Spatiotemporal matched filter",
-  "M2-P75": "Mixed spatial template 75 percent",
-  "M2-P50": "Mixed spatial template 50 percent",
-  "M2-ADAPT": "Adaptive spatial template"
-}
