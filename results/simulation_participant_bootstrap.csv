@@ -1,0 +1,225 @@
+scenario,task,method,n_participants,repetitions_per_participant,amplitude_peak_uv,detection_probability,ci_low,ci_high
+diffuse_a1p00,Active semantic judgment,Adaptive spatial template,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Active semantic judgment,Combined permutation test,21,20,1.0,0.252380952,0.192857143,0.316666667
+diffuse_a1p00,Active semantic judgment,Fixed-window amplitude test,21,20,1.0,0.261904762,0.211904762,0.311904762
+diffuse_a1p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,1.0,0.266666667,0.195238095,0.34047619
+diffuse_a1p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Active semantic judgment,Spatiotemporal matched filter,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Ignored speech,Adaptive spatial template,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Ignored speech,Combined permutation test,21,20,1.0,0.3,0.25,0.352380952
+diffuse_a1p00,Ignored speech,Fixed-window amplitude test,21,20,1.0,0.3,0.247619048,0.35952381
+diffuse_a1p00,Ignored speech,Latency-adaptive amplitude test,21,20,1.0,0.30952381,0.257142857,0.35952381
+diffuse_a1p00,Ignored speech,Mixed spatial template 50 percent,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Ignored speech,Mixed spatial template 75 percent,21,20,1.0,1.0,1.0,1.0
+diffuse_a1p00,Ignored speech,Spatiotemporal matched filter,21,20,1.0,1.0,1.0,1.0
+diffuse_a2p00,Active semantic judgment,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Active semantic judgment,Combined permutation test,21,20,2.0,0.666666667,0.569047619,0.764285714
+diffuse_a2p00,Active semantic judgment,Fixed-window amplitude test,21,20,2.0,0.614285714,0.519047619,0.711904762
+diffuse_a2p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,2.0,0.671428571,0.571428571,0.769047619
+diffuse_a2p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Active semantic judgment,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Ignored speech,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Ignored speech,Combined permutation test,21,20,2.0,0.752380952,0.671428571,0.828571429
+diffuse_a2p00,Ignored speech,Fixed-window amplitude test,21,20,2.0,0.666666667,0.585714286,0.745238095
+diffuse_a2p00,Ignored speech,Latency-adaptive amplitude test,21,20,2.0,0.761904762,0.678571429,0.84047619
+diffuse_a2p00,Ignored speech,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Ignored speech,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+diffuse_a2p00,Ignored speech,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+jitter40_a0p50,Active semantic judgment,Adaptive spatial template,21,20,0.5,0.402380952,0.297619048,0.50952381
+jitter40_a0p50,Active semantic judgment,Combined permutation test,21,20,0.5,0.0857142857,0.0571428571,0.116666667
+jitter40_a0p50,Active semantic judgment,Fixed-window amplitude test,21,20,0.5,0.0976190476,0.0738095238,0.121428571
+jitter40_a0p50,Active semantic judgment,Latency-adaptive amplitude test,21,20,0.5,0.0761904762,0.0547619048,0.1
+jitter40_a0p50,Active semantic judgment,Mixed spatial template 50 percent,21,20,0.5,0.385714286,0.285714286,0.492916667
+jitter40_a0p50,Active semantic judgment,Mixed spatial template 75 percent,21,20,0.5,0.45952381,0.34047619,0.585714286
+jitter40_a0p50,Active semantic judgment,Spatiotemporal matched filter,21,20,0.5,0.519047619,0.404761905,0.638095238
+jitter40_a0p50,Ignored speech,Adaptive spatial template,21,20,0.5,0.50952381,0.39047619,0.628571429
+jitter40_a0p50,Ignored speech,Combined permutation test,21,20,0.5,0.102380952,0.080952381,0.123809524
+jitter40_a0p50,Ignored speech,Fixed-window amplitude test,21,20,0.5,0.10952381,0.0833333333,0.138095238
+jitter40_a0p50,Ignored speech,Latency-adaptive amplitude test,21,20,0.5,0.080952381,0.0595238095,0.102380952
+jitter40_a0p50,Ignored speech,Mixed spatial template 50 percent,21,20,0.5,0.497619048,0.385714286,0.611904762
+jitter40_a0p50,Ignored speech,Mixed spatial template 75 percent,21,20,0.5,0.642857143,0.533333333,0.75
+jitter40_a0p50,Ignored speech,Spatiotemporal matched filter,21,20,0.5,0.685714286,0.578571429,0.788095238
+jitter40_a1p00,Active semantic judgment,Adaptive spatial template,21,20,1.0,0.845238095,0.752380952,0.928571429
+jitter40_a1p00,Active semantic judgment,Combined permutation test,21,20,1.0,0.15,0.10952381,0.19047619
+jitter40_a1p00,Active semantic judgment,Fixed-window amplitude test,21,20,1.0,0.169047619,0.135714286,0.202380952
+jitter40_a1p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,1.0,0.123809524,0.0928571429,0.157142857
+jitter40_a1p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,1.0,0.828571429,0.733333333,0.916666667
+jitter40_a1p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,1.0,0.892857143,0.819047619,0.957202381
+jitter40_a1p00,Active semantic judgment,Spatiotemporal matched filter,21,20,1.0,0.902380952,0.826190476,0.969047619
+jitter40_a1p00,Ignored speech,Adaptive spatial template,21,20,1.0,0.933333333,0.878571429,0.976190476
+jitter40_a1p00,Ignored speech,Combined permutation test,21,20,1.0,0.145238095,0.111904762,0.178571429
+jitter40_a1p00,Ignored speech,Fixed-window amplitude test,21,20,1.0,0.157142857,0.126190476,0.185714286
+jitter40_a1p00,Ignored speech,Latency-adaptive amplitude test,21,20,1.0,0.147619048,0.114285714,0.183333333
+jitter40_a1p00,Ignored speech,Mixed spatial template 50 percent,21,20,1.0,0.928571429,0.876190476,0.971428571
+jitter40_a1p00,Ignored speech,Mixed spatial template 75 percent,21,20,1.0,0.954761905,0.90952381,0.988095238
+jitter40_a1p00,Ignored speech,Spatiotemporal matched filter,21,20,1.0,0.957142857,0.919047619,0.988095238
+jitter40_a2p00,Active semantic judgment,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Active semantic judgment,Combined permutation test,21,20,2.0,0.345238095,0.271428571,0.426190476
+jitter40_a2p00,Active semantic judgment,Fixed-window amplitude test,21,20,2.0,0.328571429,0.257142857,0.40952381
+jitter40_a2p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,2.0,0.335714286,0.257142857,0.419047619
+jitter40_a2p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Active semantic judgment,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Ignored speech,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Ignored speech,Combined permutation test,21,20,2.0,0.378571429,0.297619048,0.45952381
+jitter40_a2p00,Ignored speech,Fixed-window amplitude test,21,20,2.0,0.397619048,0.319047619,0.473809524
+jitter40_a2p00,Ignored speech,Latency-adaptive amplitude test,21,20,2.0,0.376190476,0.295238095,0.457142857
+jitter40_a2p00,Ignored speech,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Ignored speech,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+jitter40_a2p00,Ignored speech,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+jitter80_a1p00,Active semantic judgment,Adaptive spatial template,21,20,1.0,0.466666667,0.354761905,0.580952381
+jitter80_a1p00,Active semantic judgment,Combined permutation test,21,20,1.0,0.1,0.069047619,0.130952381
+jitter80_a1p00,Active semantic judgment,Fixed-window amplitude test,21,20,1.0,0.126190476,0.0952380952,0.157142857
+jitter80_a1p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,1.0,0.0714285714,0.0476190476,0.0976190476
+jitter80_a1p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,1.0,0.466666667,0.354761905,0.583333333
+jitter80_a1p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,1.0,0.530952381,0.414285714,0.65
+jitter80_a1p00,Active semantic judgment,Spatiotemporal matched filter,21,20,1.0,0.6,0.485714286,0.711904762
+jitter80_a1p00,Ignored speech,Adaptive spatial template,21,20,1.0,0.547619048,0.44047619,0.657142857
+jitter80_a1p00,Ignored speech,Combined permutation test,21,20,1.0,0.111904762,0.0761904762,0.15
+jitter80_a1p00,Ignored speech,Fixed-window amplitude test,21,20,1.0,0.116666667,0.0857142857,0.152380952
+jitter80_a1p00,Ignored speech,Latency-adaptive amplitude test,21,20,1.0,0.0952380952,0.069047619,0.126190476
+jitter80_a1p00,Ignored speech,Mixed spatial template 50 percent,21,20,1.0,0.533333333,0.430952381,0.638095238
+jitter80_a1p00,Ignored speech,Mixed spatial template 75 percent,21,20,1.0,0.664285714,0.55952381,0.769047619
+jitter80_a1p00,Ignored speech,Spatiotemporal matched filter,21,20,1.0,0.7,0.6,0.795238095
+jitter80_a2p00,Active semantic judgment,Adaptive spatial template,21,20,2.0,0.842857143,0.752380952,0.923809524
+jitter80_a2p00,Active semantic judgment,Combined permutation test,21,20,2.0,0.271428571,0.214285714,0.335714286
+jitter80_a2p00,Active semantic judgment,Fixed-window amplitude test,21,20,2.0,0.302380952,0.242857143,0.366666667
+jitter80_a2p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,2.0,0.233333333,0.183333333,0.288095238
+jitter80_a2p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,2.0,0.838095238,0.745238095,0.919047619
+jitter80_a2p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,2.0,0.916666667,0.854761905,0.969047619
+jitter80_a2p00,Active semantic judgment,Spatiotemporal matched filter,21,20,2.0,0.919047619,0.85952381,0.969047619
+jitter80_a2p00,Ignored speech,Adaptive spatial template,21,20,2.0,0.942857143,0.892857143,0.980952381
+jitter80_a2p00,Ignored speech,Combined permutation test,21,20,2.0,0.247619048,0.195238095,0.304761905
+jitter80_a2p00,Ignored speech,Fixed-window amplitude test,21,20,2.0,0.295238095,0.235714286,0.357142857
+jitter80_a2p00,Ignored speech,Latency-adaptive amplitude test,21,20,2.0,0.207142857,0.161904762,0.257142857
+jitter80_a2p00,Ignored speech,Mixed spatial template 50 percent,21,20,2.0,0.942857143,0.892857143,0.980952381
+jitter80_a2p00,Ignored speech,Mixed spatial template 75 percent,21,20,2.0,0.966666667,0.933333333,0.992857143
+jitter80_a2p00,Ignored speech,Spatiotemporal matched filter,21,20,2.0,0.976190476,0.945238095,0.997619048
+lateral_a0p50,Active semantic judgment,Adaptive spatial template,21,20,0.5,0.573809524,0.445238095,0.702380952
+lateral_a0p50,Active semantic judgment,Combined permutation test,21,20,0.5,0.0714285714,0.0523809524,0.0928571429
+lateral_a0p50,Active semantic judgment,Fixed-window amplitude test,21,20,0.5,0.0738095238,0.0547619048,0.0952380952
+lateral_a0p50,Active semantic judgment,Latency-adaptive amplitude test,21,20,0.5,0.0714285714,0.0523809524,0.0904761905
+lateral_a0p50,Active semantic judgment,Mixed spatial template 50 percent,21,20,0.5,0.557142857,0.430952381,0.688095238
+lateral_a0p50,Active semantic judgment,Mixed spatial template 75 percent,21,20,0.5,0.657142857,0.547619048,0.761904762
+lateral_a0p50,Active semantic judgment,Spatiotemporal matched filter,21,20,0.5,0.685714286,0.580952381,0.785714286
+lateral_a0p50,Ignored speech,Adaptive spatial template,21,20,0.5,0.695238095,0.580952381,0.807142857
+lateral_a0p50,Ignored speech,Combined permutation test,21,20,0.5,0.0833333333,0.0571428571,0.10952381
+lateral_a0p50,Ignored speech,Fixed-window amplitude test,21,20,0.5,0.0952380952,0.0738095238,0.119047619
+lateral_a0p50,Ignored speech,Latency-adaptive amplitude test,21,20,0.5,0.0833333333,0.0595238095,0.107142857
+lateral_a0p50,Ignored speech,Mixed spatial template 50 percent,21,20,0.5,0.688095238,0.580952381,0.795238095
+lateral_a0p50,Ignored speech,Mixed spatial template 75 percent,21,20,0.5,0.776190476,0.685714286,0.857142857
+lateral_a0p50,Ignored speech,Spatiotemporal matched filter,21,20,0.5,0.807142857,0.721428571,0.885714286
+lateral_a1p00,Active semantic judgment,Adaptive spatial template,21,20,1.0,0.942857143,0.895238095,0.980952381
+lateral_a1p00,Active semantic judgment,Combined permutation test,21,20,1.0,0.133333333,0.0928571429,0.173809524
+lateral_a1p00,Active semantic judgment,Fixed-window amplitude test,21,20,1.0,0.135714286,0.0976190476,0.176190476
+lateral_a1p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,1.0,0.114285714,0.080952381,0.15
+lateral_a1p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,1.0,0.938095238,0.89047619,0.976190476
+lateral_a1p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,1.0,0.969047619,0.94047619,0.99047619
+lateral_a1p00,Active semantic judgment,Spatiotemporal matched filter,21,20,1.0,0.976190476,0.95,0.997619048
+lateral_a1p00,Ignored speech,Adaptive spatial template,21,20,1.0,0.964285714,0.919047619,0.997619048
+lateral_a1p00,Ignored speech,Combined permutation test,21,20,1.0,0.180952381,0.142857143,0.216666667
+lateral_a1p00,Ignored speech,Fixed-window amplitude test,21,20,1.0,0.192857143,0.15952381,0.226190476
+lateral_a1p00,Ignored speech,Latency-adaptive amplitude test,21,20,1.0,0.166666667,0.130892857,0.204761905
+lateral_a1p00,Ignored speech,Mixed spatial template 50 percent,21,20,1.0,0.961904762,0.914285714,0.995238095
+lateral_a1p00,Ignored speech,Mixed spatial template 75 percent,21,20,1.0,0.983333333,0.954761905,1.0
+lateral_a1p00,Ignored speech,Spatiotemporal matched filter,21,20,1.0,0.99047619,0.973809524,1.0
+lateral_a2p00,Active semantic judgment,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Active semantic judgment,Combined permutation test,21,20,2.0,0.378571429,0.297559524,0.469047619
+lateral_a2p00,Active semantic judgment,Fixed-window amplitude test,21,20,2.0,0.371428571,0.3,0.445238095
+lateral_a2p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,2.0,0.385714286,0.295238095,0.480952381
+lateral_a2p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Active semantic judgment,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Ignored speech,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Ignored speech,Combined permutation test,21,20,2.0,0.45,0.380952381,0.516666667
+lateral_a2p00,Ignored speech,Fixed-window amplitude test,21,20,2.0,0.411904762,0.35,0.473809524
+lateral_a2p00,Ignored speech,Latency-adaptive amplitude test,21,20,2.0,0.454761905,0.376190476,0.528571429
+lateral_a2p00,Ignored speech,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Ignored speech,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+lateral_a2p00,Ignored speech,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+matched_a0p25,Active semantic judgment,Adaptive spatial template,21,20,0.25,0.176190476,0.0928571429,0.285714286
+matched_a0p25,Active semantic judgment,Combined permutation test,21,20,0.25,0.0619047619,0.0404761905,0.0833333333
+matched_a0p25,Active semantic judgment,Fixed-window amplitude test,21,20,0.25,0.0785714286,0.0523809524,0.104761905
+matched_a0p25,Active semantic judgment,Latency-adaptive amplitude test,21,20,0.25,0.05,0.030952381,0.0714285714
+matched_a0p25,Active semantic judgment,Mixed spatial template 50 percent,21,20,0.25,0.178571429,0.0928571429,0.285714286
+matched_a0p25,Active semantic judgment,Mixed spatial template 75 percent,21,20,0.25,0.228571429,0.14047619,0.335714286
+matched_a0p25,Active semantic judgment,Spatiotemporal matched filter,21,20,0.25,0.254761905,0.161904762,0.364285714
+matched_a0p25,Ignored speech,Adaptive spatial template,21,20,0.25,0.271428571,0.19047619,0.369047619
+matched_a0p25,Ignored speech,Combined permutation test,21,20,0.25,0.0880952381,0.0619047619,0.116666667
+matched_a0p25,Ignored speech,Fixed-window amplitude test,21,20,0.25,0.0904761905,0.0666666667,0.116666667
+matched_a0p25,Ignored speech,Latency-adaptive amplitude test,21,20,0.25,0.0833333333,0.0595238095,0.10952381
+matched_a0p25,Ignored speech,Mixed spatial template 50 percent,21,20,0.25,0.252380952,0.185714286,0.323809524
+matched_a0p25,Ignored speech,Mixed spatial template 75 percent,21,20,0.25,0.378571429,0.269047619,0.497619048
+matched_a0p25,Ignored speech,Spatiotemporal matched filter,21,20,0.25,0.438095238,0.32375,0.561904762
+matched_a0p50,Active semantic judgment,Adaptive spatial template,21,20,0.5,0.583333333,0.454761905,0.70952381
+matched_a0p50,Active semantic judgment,Combined permutation test,21,20,0.5,0.080952381,0.0476190476,0.119047619
+matched_a0p50,Active semantic judgment,Fixed-window amplitude test,21,20,0.5,0.0857142857,0.0571428571,0.119047619
+matched_a0p50,Active semantic judgment,Latency-adaptive amplitude test,21,20,0.5,0.0619047619,0.030952381,0.0976190476
+matched_a0p50,Active semantic judgment,Mixed spatial template 50 percent,21,20,0.5,0.569047619,0.442857143,0.688095238
+matched_a0p50,Active semantic judgment,Mixed spatial template 75 percent,21,20,0.5,0.638095238,0.514285714,0.75952381
+matched_a0p50,Active semantic judgment,Spatiotemporal matched filter,21,20,0.5,0.7,0.585714286,0.807142857
+matched_a0p50,Ignored speech,Adaptive spatial template,21,20,0.5,0.70952381,0.592857143,0.819047619
+matched_a0p50,Ignored speech,Combined permutation test,21,20,0.5,0.104761905,0.0785714286,0.130952381
+matched_a0p50,Ignored speech,Fixed-window amplitude test,21,20,0.5,0.130952381,0.102380952,0.161904762
+matched_a0p50,Ignored speech,Latency-adaptive amplitude test,21,20,0.5,0.0976190476,0.0714285714,0.123809524
+matched_a0p50,Ignored speech,Mixed spatial template 50 percent,21,20,0.5,0.688095238,0.578571429,0.792857143
+matched_a0p50,Ignored speech,Mixed spatial template 75 percent,21,20,0.5,0.792857143,0.685714286,0.888095238
+matched_a0p50,Ignored speech,Spatiotemporal matched filter,21,20,0.5,0.838095238,0.747619048,0.914345238
+matched_a0p75,Active semantic judgment,Adaptive spatial template,21,20,0.75,0.854761905,0.764285714,0.933333333
+matched_a0p75,Active semantic judgment,Combined permutation test,21,20,0.75,0.121428571,0.080952381,0.161904762
+matched_a0p75,Active semantic judgment,Fixed-window amplitude test,21,20,0.75,0.142857143,0.107142857,0.178571429
+matched_a0p75,Active semantic judgment,Latency-adaptive amplitude test,21,20,0.75,0.102380952,0.0714285714,0.130952381
+matched_a0p75,Active semantic judgment,Mixed spatial template 50 percent,21,20,0.75,0.852380952,0.761904762,0.935714286
+matched_a0p75,Active semantic judgment,Mixed spatial template 75 percent,21,20,0.75,0.914285714,0.847619048,0.969047619
+matched_a0p75,Active semantic judgment,Spatiotemporal matched filter,21,20,0.75,0.923809524,0.866666667,0.971428571
+matched_a0p75,Ignored speech,Adaptive spatial template,21,20,0.75,0.902380952,0.830952381,0.966666667
+matched_a0p75,Ignored speech,Combined permutation test,21,20,0.75,0.135714286,0.102380952,0.166666667
+matched_a0p75,Ignored speech,Fixed-window amplitude test,21,20,0.75,0.15952381,0.123809524,0.195238095
+matched_a0p75,Ignored speech,Latency-adaptive amplitude test,21,20,0.75,0.121428571,0.0904761905,0.152380952
+matched_a0p75,Ignored speech,Mixed spatial template 50 percent,21,20,0.75,0.902380952,0.826190476,0.969047619
+matched_a0p75,Ignored speech,Mixed spatial template 75 percent,21,20,0.75,0.935714286,0.880952381,0.980952381
+matched_a0p75,Ignored speech,Spatiotemporal matched filter,21,20,0.75,0.952380952,0.90952381,0.988095238
+matched_a1p00,Active semantic judgment,Adaptive spatial template,21,20,1.0,0.954761905,0.911904762,0.99047619
+matched_a1p00,Active semantic judgment,Combined permutation test,21,20,1.0,0.185714286,0.145238095,0.226190476
+matched_a1p00,Active semantic judgment,Fixed-window amplitude test,21,20,1.0,0.192857143,0.15952381,0.228571429
+matched_a1p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,1.0,0.188095238,0.135714286,0.247619048
+matched_a1p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,1.0,0.954761905,0.911904762,0.99047619
+matched_a1p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,1.0,0.985714286,0.966666667,1.0
+matched_a1p00,Active semantic judgment,Spatiotemporal matched filter,21,20,1.0,0.971428571,0.935714286,0.995238095
+matched_a1p00,Ignored speech,Adaptive spatial template,21,20,1.0,0.992857143,0.980952381,1.0
+matched_a1p00,Ignored speech,Combined permutation test,21,20,1.0,0.161904762,0.119047619,0.207142857
+matched_a1p00,Ignored speech,Fixed-window amplitude test,21,20,1.0,0.171428571,0.126190476,0.219047619
+matched_a1p00,Ignored speech,Latency-adaptive amplitude test,21,20,1.0,0.166666667,0.119047619,0.214285714
+matched_a1p00,Ignored speech,Mixed spatial template 50 percent,21,20,1.0,0.992857143,0.980952381,1.0
+matched_a1p00,Ignored speech,Mixed spatial template 75 percent,21,20,1.0,0.995238095,0.988095238,1.0
+matched_a1p00,Ignored speech,Spatiotemporal matched filter,21,20,1.0,1.0,1.0,1.0
+matched_a2p00,Active semantic judgment,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Active semantic judgment,Combined permutation test,21,20,2.0,0.464285714,0.376190476,0.55952381
+matched_a2p00,Active semantic judgment,Fixed-window amplitude test,21,20,2.0,0.438095238,0.364285714,0.519047619
+matched_a2p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,2.0,0.466666667,0.366666667,0.573809524
+matched_a2p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Active semantic judgment,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Ignored speech,Adaptive spatial template,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Ignored speech,Combined permutation test,21,20,2.0,0.485714286,0.39047619,0.580952381
+matched_a2p00,Ignored speech,Fixed-window amplitude test,21,20,2.0,0.447619048,0.361904762,0.530952381
+matched_a2p00,Ignored speech,Latency-adaptive amplitude test,21,20,2.0,0.495238095,0.397619048,0.59047619
+matched_a2p00,Ignored speech,Mixed spatial template 50 percent,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Ignored speech,Mixed spatial template 75 percent,21,20,2.0,1.0,1.0,1.0
+matched_a2p00,Ignored speech,Spatiotemporal matched filter,21,20,2.0,1.0,1.0,1.0
+null_a0p00,Active semantic judgment,Adaptive spatial template,21,20,0.0,0.0595238095,0.0452380952,0.0738095238
+null_a0p00,Active semantic judgment,Combined permutation test,21,20,0.0,0.0428571429,0.0238095238,0.0619047619
+null_a0p00,Active semantic judgment,Fixed-window amplitude test,21,20,0.0,0.0761904762,0.05,0.104761905
+null_a0p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,0.0,0.0357142857,0.0214285714,0.05
+null_a0p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,0.0,0.0619047619,0.0476190476,0.0738095238
+null_a0p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,0.0,0.0571428571,0.0357142857,0.0761904762
+null_a0p00,Active semantic judgment,Spatiotemporal matched filter,21,20,0.0,0.0428571429,0.0261904762,0.0595238095
+null_a0p00,Ignored speech,Adaptive spatial template,21,20,0.0,0.030952381,0.0142857143,0.05
+null_a0p00,Ignored speech,Combined permutation test,21,20,0.0,0.05,0.0333333333,0.0666666667
+null_a0p00,Ignored speech,Fixed-window amplitude test,21,20,0.0,0.0547619048,0.0333333333,0.0785714286
+null_a0p00,Ignored speech,Latency-adaptive amplitude test,21,20,0.0,0.0476190476,0.030952381,0.0666666667
+null_a0p00,Ignored speech,Mixed spatial template 50 percent,21,20,0.0,0.0333333333,0.0166666667,0.0523809524
+null_a0p00,Ignored speech,Mixed spatial template 75 percent,21,20,0.0,0.0404761905,0.0238095238,0.0595238095
+null_a0p00,Ignored speech,Spatiotemporal matched filter,21,20,0.0,0.0476190476,0.0285714286,0.0666666667

@@ -1,0 +1,5 @@
+task,method,n,median_signed_effect_uv,median_bootstrap_sme_uv,median_negative_sign_proportion
+Active semantic judgment,Fixed-window amplitude test,21,-1.28789994,0.570299038,0.982
+Active semantic judgment,Latency-adaptive amplitude test,21,-1.49388733,0.859725348,0.9475
+Ignored speech,Fixed-window amplitude test,21,-0.405113054,0.538648974,0.81
+Ignored speech,Latency-adaptive amplitude test,21,-0.810023637,0.773195164,0.791
