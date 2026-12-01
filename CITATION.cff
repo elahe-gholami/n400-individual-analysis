@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite this analysis software release and the source dataset and article listed in README.md."
+type: software
+title: "Individual-level detection of semantic incongruency in the N400 time window: a retrospective within-dataset comparison"
+authors:
+  - given-names: "Elahe"
+    family-names: "Gholami"
+    affiliation: "Department of Cognitive Neuroscience, Faculty of Education Science and Psychology, University of Tabriz, Tabriz, Iran"
+  - given-names: "Meysam"
+    family-names: "Kharghani"
+    affiliation: "Department of Cognitive Neuroscience, Faculty of Education Science and Psychology, University of Tabriz, Tabriz, Iran"
+  - given-names: "Soomaayeh"
+    family-names: "Heysieattalab"
+    affiliation: "Department of Cognitive Neuroscience, Faculty of Education Science and Psychology, University of Tabriz, Tabriz, Iran"
+  - given-names: "Farhad Farkhondeh"
+    family-names: "Tale Navi"
+    affiliation: "Department of Cognitive Neuroscience, Faculty of Education Science and Psychology, University of Tabriz, Tabriz, Iran"
+contact:
+  - given-names: "Soomaayeh"
+    family-names: "Heysieattalab"
+    email: "heysieattalab@gmail.com"
+version: "1.3.0"
+license: MIT
+repository-code: "https://github.com/elahe-gholami/n400-individual-analysis"
+abstract: "Retrospective within-dataset methodological evaluation of individual semantic incongruency detection in the N400 time window, including empirical-versus-simulation comparisons, Stage 4A/4B/4C model source, unified Stage 5A analysis source, and explicitly post hoc robustness diagnostics in OpenNeuro ds004940 version 1.0.1."
+keywords:
+  - N400
+  - EEG
+  - event-related potentials
+  - permutation testing
+  - matched filtering
+  - individual-level inference
+  - reproducibility

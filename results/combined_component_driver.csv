@@ -1,0 +1,5 @@
+task,component,n_recordings,combined_raw_detections,combined_bh_detections,n_total
+Active semantic judgment,Fixed-window amplitude test,12,6,5,21
+Active semantic judgment,Latency-adaptive amplitude test,9,6,6,21
+Ignored speech,Fixed-window amplitude test,7,1,0,21
+Ignored speech,Latency-adaptive amplitude test,14,5,0,21

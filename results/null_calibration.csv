@@ -1,0 +1,15 @@
+scenario,task,method,n_participants,repetitions_per_participant,amplitude_peak_uv,detection_probability,ci_low,ci_high
+null_a0p00,Active semantic judgment,Adaptive spatial template,21,20,0,0.0595238095,0.0452380952,0.0738095238
+null_a0p00,Active semantic judgment,Combined permutation test,21,20,0,0.0428571429,0.0238095238,0.0619047619
+null_a0p00,Active semantic judgment,Fixed-window amplitude test,21,20,0,0.0761904762,0.05,0.104761905
+null_a0p00,Active semantic judgment,Latency-adaptive amplitude test,21,20,0,0.0357142857,0.0214285714,0.05
+null_a0p00,Active semantic judgment,Mixed spatial template 50 percent,21,20,0,0.0619047619,0.0476190476,0.0738095238
+null_a0p00,Active semantic judgment,Mixed spatial template 75 percent,21,20,0,0.0571428571,0.0357142857,0.0761904762
+null_a0p00,Active semantic judgment,Spatiotemporal matched filter,21,20,0,0.0428571429,0.0261904762,0.0595238095
+null_a0p00,Ignored speech,Adaptive spatial template,21,20,0,0.030952381,0.0142857143,0.05
+null_a0p00,Ignored speech,Combined permutation test,21,20,0,0.05,0.0333333333,0.0666666667
+null_a0p00,Ignored speech,Fixed-window amplitude test,21,20,0,0.0547619048,0.0333333333,0.0785714286
+null_a0p00,Ignored speech,Latency-adaptive amplitude test,21,20,0,0.0476190476,0.030952381,0.0666666667
+null_a0p00,Ignored speech,Mixed spatial template 50 percent,21,20,0,0.0333333333,0.0166666667,0.0523809524
+null_a0p00,Ignored speech,Mixed spatial template 75 percent,21,20,0,0.0404761905,0.0238095238,0.0595238095
+null_a0p00,Ignored speech,Spatiotemporal matched filter,21,20,0,0.0476190476,0.0285714286,0.0666666667

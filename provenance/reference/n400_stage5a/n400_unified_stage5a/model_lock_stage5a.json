@@ -1,0 +1,75 @@
+{
+  "spec_version": "1.0.0-n400-stage5a-unified-real",
+  "analysis_id": "N400-M0-M1-M01-M2P100-UNIFIED-REAL-20260801",
+  "status": "LOCKED_BEFORE_ANY_REAL_CONTRAST_REVEAL",
+  "models": ["M0", "M1", "M01", "M2-P100"],
+  "condition_coding": {
+    "y0": "Congruent",
+    "y1": "Incongruent",
+    "contrast": "Incongruent_minus_Congruent"
+  },
+  "component": {
+    "name": "N400",
+    "direction_multiplier": -1.0,
+    "roi_channels": ["Cz", "CPz", "Pz", "C1", "C2", "CP1", "CP2", "P1", "P2", "P3", "P4"],
+    "m0_fixed_window_ms": [300.0, 500.0],
+    "m1_search_window_ms": [250.0, 600.0],
+    "m1_half_width_ms": 25.0,
+    "candidate_step_ms": 10.0
+  },
+  "m2": {
+    "model": "M2-P100",
+    "population_lambdas": [1.0],
+    "temporal_centers_ms": [320.0, 360.0, 400.0, 440.0, 480.0],
+    "temporal_sigma_ms": [45.0, 70.0, 100.0],
+    "spatial_centers": ["Cz", "CPz", "Pz"],
+    "spatial_width_radians": [0.5, 0.8]
+  },
+  "permutation": {
+    "seed": 20260801,
+    "n_permutations": 4999,
+    "one_sided_alpha": 0.05,
+    "scope": "within_subject_task_and_item_fold",
+    "joint_models": true,
+    "p_value_formula": "(1 + count(T_perm >= T_observed)) / (1 + B)",
+    "m01_statistic": "max(M0_z, M1_z) recomputed inside every permutation"
+  },
+  "input_contract": {
+    "eligibility_column": "eligible_primary_item_grouped_cv",
+    "fold_column": "item_fold",
+    "required_units": 42,
+    "required_active_units": 21,
+    "required_passive_units": 21,
+    "required_folds_per_unit": 5,
+    "required_m2_channels": 35,
+    "required_temporal_templates": 15,
+    "required_spatial_priors": 6,
+    "required_m1_candidates": 31
+  },
+  "calibration_evidence": {
+    "m2_stage4c_run_summary_sha256": "c3112b4e08ec2b74c95b260b230d96b58002486aebad35e4b225036811428616",
+    "m2_stage4c_model_comparison_sha256": "c10d4328d7fc4c01a93bcdca66538aa7583f05f72a4dc488470fe8814a15600e",
+    "m2_selected_model": "M2-P100",
+    "m2_combined_null_false_positive_rate": 0.04523809523809524,
+    "important_note": "M0/M1/M01 and M2 were calibrated under null and injection before this lock."
+  },
+  "core_sha256": "f9c7267e4517984f3bf8a9118a90f75e7a5463f0e527868fddc7ce5649f4ffdf",
+  "reporting": {
+    "primary_results": "unit-level one-sided permutation p values for all four locked models",
+    "primary_detection_rule": "permutation_p <= 0.05",
+    "primary_model_comparison": "M2-P100 versus M01 within each task",
+    "secondary_outputs": [
+      "BH q values within model and task",
+      "task-specific detection counts",
+      "exact McNemar comparisons",
+      "M1 latency and M01 driver",
+      "M2 temporal and spatial template descriptors"
+    ],
+    "interpretation_limits": [
+      "M2 effect score is not measured in microvolts",
+      "M2 selected spatial center is not neural-source localization",
+      "the all-42 summary is descriptive because Active and Passive overlap by participant"
+    ]
+  },
+  "important_note": "This is the single unified real-label reveal. No model, parameter, direction, or output choice may be changed after results are seen."
+}

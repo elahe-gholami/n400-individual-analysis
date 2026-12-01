@@ -1,0 +1,9 @@
+task,method,n,detected,proportion,ci_low,ci_high,detected_after_bh
+Active semantic judgment,Combined permutation test,21,12,0.571428571,0.340206309,0.781803143,11
+Active semantic judgment,Fixed-window amplitude test,21,14,0.666666667,0.430324517,0.854123058,10
+Active semantic judgment,Latency-adaptive amplitude test,21,11,0.523809524,0.297806839,0.742869374,8
+Active semantic judgment,Spatiotemporal matched filter,21,3,0.142857143,0.0304889676,0.363423987,0
+Ignored speech,Combined permutation test,21,6,0.285714286,0.112809404,0.521751118,0
+Ignored speech,Fixed-window amplitude test,21,2,0.0952380952,0.0117493179,0.303774407,0
+Ignored speech,Latency-adaptive amplitude test,21,5,0.238095238,0.0821758756,0.471659828,2
+Ignored speech,Spatiotemporal matched filter,21,2,0.0952380952,0.0117493179,0.303774407,0

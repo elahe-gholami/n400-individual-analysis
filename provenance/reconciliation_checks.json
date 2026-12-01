@@ -1,0 +1,44 @@
+{
+  "stage4c_power_reconciliation": {
+    "rows": 224,
+    "expected_rows": 224,
+    "max_abs_difference": 4.761905314509818e-10,
+    "passed": true
+  },
+  "stage5a_archive": {
+    "rows": 168,
+    "participant_task_units": 42,
+    "models": 4,
+    "passed": true
+  },
+  "main_table_1_reconciliation": {
+    "public_aggregate_rows": 8,
+    "stage5a_detection_counts_match": true,
+    "passed": true
+  },
+  "supplementary_s12_rows": {
+    "rows": 8,
+    "passed": true
+  },
+  "supplementary_s13_rows": {
+    "rows": 12,
+    "passed": true
+  },
+  "supplementary_s15_rows": {
+    "rows": 12,
+    "passed": true
+  },
+  "supplementary_s17_rows": {
+    "rows": 4,
+    "passed": true
+  },
+  "supplementary_s17_reconciles_public_component_summary": {
+    "passed": true
+  },
+  "machine_readable_tables": {
+    "main_tables": 3,
+    "supplementary_tables": 17,
+    "status_rows": 20,
+    "passed": true
+  }
+}
