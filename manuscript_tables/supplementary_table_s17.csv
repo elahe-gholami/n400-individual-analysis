@@ -1,0 +1,5 @@
+Task,Component with larger observed statistic,All recordings,Combined raw detections,Combined BH detections
+Active semantic judgment,Fixed-window amplitude test,12/21,6/12,5/12
+Active semantic judgment,Latency-adaptive amplitude test,9/21,6/9,6/9
+Ignored speech,Fixed-window amplitude test,7/21,1/7,0/7
+Ignored speech,Latency-adaptive amplitude test,14/21,5/14,0/14

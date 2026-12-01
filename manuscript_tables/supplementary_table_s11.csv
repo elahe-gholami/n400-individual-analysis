@@ -1,0 +1,7 @@
+Component,Nearest template,Similarity,Interpretation
+"Temporal, raw support",400 ms / SD 45 ms,0.663031,Raw injected waveform compared over 250–600 ms; includes its nonzero support mean.
+"Temporal, support-centered",400 ms / SD 45 ms,0.989614,Shape-only comparison after subtracting the injected waveform's support mean.
+"Temporal, raw full epoch",400 ms / SD 45 ms,0.663014,Raw waveform compared over the full epoch.
+"Spatial, ordinary cosine",CPz / 0.5 rad,1.000000,Exact spatial-template match by construction.
+"Spatial, Mahalanobis cosine",CPz / 0.5 rad,1.000000,Mean across fold-specific covariance geometries.
+Separable component product,Centered temporal × spatial,0.989614,Descriptive product only; not an end-to-end detector score.

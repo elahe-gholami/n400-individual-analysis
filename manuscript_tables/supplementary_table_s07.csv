@@ -1,0 +1,7 @@
+Task,Method,n,Median signed effect (µV),Median bootstrap SME (µV),Median bootstrap Pr(effect < 0)
+Active semantic judgment,Fixed-window amplitude test,21,-1.288,0.570,0.982
+Active semantic judgment,Latency-adaptive amplitude test,21,-1.494,0.860,0.948
+Ignored speech,Fixed-window amplitude test,21,-0.405,0.539,0.810
+Ignored speech,Latency-adaptive amplitude test,21,-0.810,0.773,0.791
+Active semantic judgment,Combined permutation test,21,-1.703,0.658,0.989
+Ignored speech,Combined permutation test,21,-0.895,0.642,0.911

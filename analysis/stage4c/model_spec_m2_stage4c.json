@@ -1,0 +1,66 @@
+{
+  "spec_version": "0.8.0-m2-stage4c-calibrated-power",
+  "status": "injection_power_and_recovery_not_real_effect_analysis",
+  "seed": 20260731,
+  "eligibility_column": "eligible_primary_item_grouped_cv",
+  "fold_column": "item_fold",
+  "component": {
+    "name": "N400",
+    "direction_multiplier": -1.0,
+    "roi_channels": ["Cz", "CPz", "Pz", "C1", "C2", "CP1", "CP2", "P1", "P2", "P3", "P4"],
+    "m0_fixed_window_ms": [300.0, 500.0],
+    "m1_search_window_ms": [250.0, 600.0],
+    "m1_half_width_ms": 25.0,
+    "candidate_step_ms": 10.0
+  },
+  "temporal_bank": {
+    "centers_ms": [320.0, 360.0, 400.0, 440.0, 480.0],
+    "sigma_ms": [45.0, 70.0, 100.0],
+    "support_ms": [250.0, 600.0],
+    "zero_mean": true
+  },
+  "m2_variants": {
+    "M2-P100": [1.0],
+    "M2-P75": [0.75],
+    "M2-P50": [0.5],
+    "M2-ADAPT": [1.0, 0.75, 0.5]
+  },
+  "injection_scenarios": [
+    {"id": "null_a0p00", "family": "null", "amplitude_uv": 0.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+
+    {"id": "matched_a0p25", "family": "matched", "amplitude_uv": 0.25, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "matched_a0p50", "family": "matched", "amplitude_uv": 0.5, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "matched_a0p75", "family": "matched", "amplitude_uv": 0.75, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "matched_a1p00", "family": "matched", "amplitude_uv": 1.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "matched_a2p00", "family": "matched", "amplitude_uv": 2.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+
+    {"id": "jitter40_a0p50", "family": "jitter40", "amplitude_uv": 0.5, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 40.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "jitter40_a1p00", "family": "jitter40", "amplitude_uv": 1.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 40.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "jitter40_a2p00", "family": "jitter40", "amplitude_uv": 2.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 40.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+
+    {"id": "jitter80_a1p00", "family": "jitter80", "amplitude_uv": 1.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 80.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+    {"id": "jitter80_a2p00", "family": "jitter80", "amplitude_uv": 2.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 80.0, "spatial_center": "CPz", "spatial_width_radians": 0.5},
+
+    {"id": "lateral_a0p50", "family": "lateral", "amplitude_uv": 0.5, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CP2", "spatial_width_radians": 0.5},
+    {"id": "lateral_a1p00", "family": "lateral", "amplitude_uv": 1.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CP2", "spatial_width_radians": 0.5},
+    {"id": "lateral_a2p00", "family": "lateral", "amplitude_uv": 2.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CP2", "spatial_width_radians": 0.5},
+
+    {"id": "diffuse_a1p00", "family": "diffuse", "amplitude_uv": 1.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 1.2},
+    {"id": "diffuse_a2p00", "family": "diffuse", "amplitude_uv": 2.0, "center_ms": 400.0, "sigma_ms": 55.0, "jitter_sd_ms": 0.0, "spatial_center": "CPz", "spatial_width_radians": 1.2}
+  ],
+  "calibration": {
+    "outer_repetitions_default": 20,
+    "inner_permutations_default": 99,
+    "one_sided_alpha": 0.05,
+    "null_false_positive_descriptive_band": [0.02, 0.08],
+    "permutation_scope": "within_unit_and_item_fold",
+    "p_value_formula": "(1 + count(T_perm >= T_observed)) / (1 + B)"
+  },
+  "gates": {
+    "required_units": 42,
+    "required_folds_per_unit": 5,
+    "expected_scenarios": 16,
+    "expected_models": 7
+  },
+  "important_note": "Peak amplitude is defined at the injected spatial-center channel. Stage 4C never tests the original real condition contrast."
+}

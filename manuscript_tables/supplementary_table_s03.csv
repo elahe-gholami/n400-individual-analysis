@@ -1,0 +1,13 @@
+Task,First method,Second method,Second−first,Bootstrap 95% interval,Discordance first/second only,Exact p,BH q
+Active semantic judgment,Fixed-window amplitude test,Latency-adaptive amplitude test,-0.143,"[-0.333, 0.048]",4/1,0.375000,0.562500
+Active semantic judgment,Fixed-window amplitude test,Combined permutation test,-0.095,"[-0.286, 0.095]",3/1,0.625000,0.750000
+Active semantic judgment,Fixed-window amplitude test,Spatiotemporal matched filter,-0.524,"[-0.762, -0.286]",12/1,0.003418,0.011719
+Active semantic judgment,Latency-adaptive amplitude test,Combined permutation test,0.048,"[0.000, 0.143]",0/1,1.000000,1.000000
+Active semantic judgment,Latency-adaptive amplitude test,Spatiotemporal matched filter,-0.381,"[-0.571, -0.190]",8/0,0.007812,0.015625
+Active semantic judgment,Combined permutation test,Spatiotemporal matched filter,-0.429,"[-0.667, -0.238]",9/0,0.003906,0.011719
+Ignored speech,Fixed-window amplitude test,Latency-adaptive amplitude test,0.143,"[-0.048, 0.333]",1/4,0.375000,0.562500
+Ignored speech,Fixed-window amplitude test,Combined permutation test,0.190,"[0.048, 0.381]",0/4,0.125000,0.562500
+Ignored speech,Fixed-window amplitude test,Spatiotemporal matched filter,0.000,"[-0.143, 0.143]",1/1,1.000000,1.000000
+Ignored speech,Latency-adaptive amplitude test,Combined permutation test,0.048,"[0.000, 0.143]",0/1,1.000000,1.000000
+Ignored speech,Latency-adaptive amplitude test,Spatiotemporal matched filter,-0.143,"[-0.333, 0.048]",4/1,0.375000,0.562500
+Ignored speech,Combined permutation test,Spatiotemporal matched filter,-0.190,"[-0.429, 0.000]",5/1,0.218750,0.562500

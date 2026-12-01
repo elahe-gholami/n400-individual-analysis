@@ -1,0 +1,36 @@
+{
+  "spec_version": "0.7.0-m2-stage4ab",
+  "status": "m2_cache_and_null_only_not_real_effect_analysis",
+  "seed": 20260730,
+  "eligibility_column": "eligible_primary_item_grouped_cv",
+  "fold_column": "item_fold",
+  "channels": ["Fp1", "Fp2", "F7", "F3", "Fz", "F4", "F8", "FC5", "FC1", "FC2", "FC6", "T7", "C3", "C1", "Cz", "C2", "C4", "T8", "TP7", "CP5", "CP1", "CPz", "CP2", "CP6", "P7", "P5", "P3", "P1", "Pz", "P2", "P4", "P8", "PO7", "O1", "O2"],
+  "temporal_bank": {
+    "centers_ms": [320.0, 360.0, 400.0, 440.0, 480.0],
+    "sigma_ms": [45.0, 70.0, 100.0],
+    "support_ms": [250.0, 600.0],
+    "zero_mean": true
+  },
+  "spatial_bank": {
+    "center_channels": ["Cz", "CPz", "Pz"],
+    "angular_width_radians": [0.5, 0.8],
+    "individual_template_lambdas": [1.0, 0.75, 0.5]
+  },
+  "regularization": {
+    "covariance_diagonal_shrinkage": 0.2,
+    "ridge_fraction_of_trace": 0.000001
+  },
+  "calibration": {
+    "outer_repetitions_default": 50,
+    "inner_permutations_default": 99,
+    "one_sided_alpha": 0.05,
+    "permutation_scope": "within_unit_and_item_fold",
+    "null_false_positive_descriptive_band": [0.02, 0.08]
+  },
+  "gates": {
+    "required_units": 42,
+    "required_folds_per_unit": 5,
+    "minimum_selected_channels": 30
+  },
+  "important_note": "M2 is a cross-fitted, shrinkage-whitened, multi-template detector. Every supervised choice is repeated inside permutation."
+}

@@ -1,0 +1,5 @@
+Method,Active semantic judgment raw,Active semantic judgment BH,Ignored raw,Ignored BH
+Fixed-window amplitude test,"14/21 66.7% [43.0, 85.4]",10/21,"2/21 9.5% [1.2, 30.4]",0/21
+Latency-adaptive amplitude test,"11/21 52.4% [29.8, 74.3]",8/21,"5/21 23.8% [8.2, 47.2]",2/21
+Combined permutation test,"12/21 57.1% [34.0, 78.2]",11/21,"6/21 28.6% [11.3, 52.2]",0/21
+Spatiotemporal matched filter,"3/21 14.3% [3.0, 36.3]",0/21,"2/21 9.5% [1.2, 30.4]",0/21

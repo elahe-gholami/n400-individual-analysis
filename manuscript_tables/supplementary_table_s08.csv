@@ -1,0 +1,22 @@
+Audit item,Result
+Empirical individual tests recomputed,168
+Permutations per empirical test,4999
+Exact archived p-value matches,168/168
+Maximum absolute p-value difference,0.0e+00
+Maximum absolute z-statistic difference,1.55e-15
+Pair-preserving units recomputed,42
+Pair-preserving permutations per unit,4999
+Archived pair p-values agree,True
+Immutable input files hash-verified,100
+Archived simulation evaluations summarized,"94,080"
+Participant-bootstrap replicates for summaries,"10,000"
+Continuous-EEG preprocessing rerun,False
+Original simulation repetitions rerun,False
+Automated regression tests,14/14 passed
+Unified Stage5A elapsed time (all four procedures),"4,914.75 s (81.9 min); includes validation, cache loading, analysis, and output writing"
+Joint permutation draws,"209,958 (42 recordings × 4,999 permutations; same permuted labels used across four procedures)"
+Matched-filter fold-by-candidate evaluations,"94,481,100 (42 × 4,999 × 5 folds × 15 temporal × 6 spatial candidates)"
+Cached inputs reused across permutations,Trial-level temporal-projection features; fold-specific inverse covariance; spatial priors; fixed-window/adaptive benchmark features
+Label-dependent matched-filter selection,Recomputed within every permutation
+Explicit process-level parallelization,None in archived driver; BLAS thread configuration not recorded
+Hardware and exact software versions,Not preserved in archived Stage5A run metadata

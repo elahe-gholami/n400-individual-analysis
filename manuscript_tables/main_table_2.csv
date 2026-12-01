@@ -1,0 +1,5 @@
+Method,Active semantic judgment,Ignored,Discordance (A/I),Exact p (BH q)
+Fixed-window amplitude test,13/20,2/20,11/0,0.00098 (0.00391)
+Latency-adaptive amplitude test,10/20,5/20,6/1,0.12500 (0.16667)
+Combined permutation test,11/20,6/20,6/1,0.12500 (0.16667)
+Spatiotemporal matched filter,3/20,1/20,3/1,0.62500 (0.62500)

@@ -1,0 +1,13 @@
+Task,First method,Second method,Discordant first/second only,Exact p,BH q (6/task),BH q (12),Bonferroni p (12)
+Active semantic judgment,Fixed-window amplitude test,Latency-adaptive amplitude test,4/1,0.375,0.5625,0.5625,1.0
+Active semantic judgment,Fixed-window amplitude test,Combined permutation test,3/1,0.625,0.75,0.8333333333333334,1.0
+Active semantic judgment,Fixed-window amplitude test,Spatiotemporal matched filter,12/1,0.00341796875,0.01171875,0.0234375,0.041015625
+Active semantic judgment,Latency-adaptive amplitude test,Combined permutation test,0/1,1.0,1.0,1.0,1.0
+Active semantic judgment,Latency-adaptive amplitude test,Spatiotemporal matched filter,8/0,0.0078125,0.015625,0.03125,0.09375
+Active semantic judgment,Combined permutation test,Spatiotemporal matched filter,9/0,0.00390625,0.01171875,0.0234375,0.046875
+Ignored speech,Fixed-window amplitude test,Latency-adaptive amplitude test,1/4,0.375,0.5625,0.5625,1.0
+Ignored speech,Fixed-window amplitude test,Combined permutation test,0/4,0.125,0.5625,0.375,1.0
+Ignored speech,Fixed-window amplitude test,Spatiotemporal matched filter,1/1,1.0,1.0,1.0,1.0
+Ignored speech,Latency-adaptive amplitude test,Combined permutation test,0/1,1.0,1.0,1.0,1.0
+Ignored speech,Latency-adaptive amplitude test,Spatiotemporal matched filter,4/1,0.375,0.5625,0.5625,1.0
+Ignored speech,Combined permutation test,Spatiotemporal matched filter,5/1,0.21875,0.5625,0.525,1.0

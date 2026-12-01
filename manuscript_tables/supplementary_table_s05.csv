@@ -1,0 +1,9 @@
+Task,Window definition,n,Raw detections,BH detections,Median signed effect (µV)
+Active semantic judgment,"11-channel ROI, 300–500 ms (primary)",21,14,10,-1.288
+Active semantic judgment,"11-channel ROI, 300–600 ms",21,17,13,-1.393
+Active semantic judgment,"Cz/Pz, 395–405 ms",21,9,6,-1.730
+Active semantic judgment,"13-channel ROI, 300–500 ms",21,13,12,-1.285
+Ignored speech,"11-channel ROI, 300–500 ms (primary)",21,2,0,-0.405
+Ignored speech,"11-channel ROI, 300–600 ms",21,5,1,-0.586
+Ignored speech,"Cz/Pz, 395–405 ms",21,3,0,-0.443
+Ignored speech,"13-channel ROI, 300–500 ms",21,2,0,-0.282

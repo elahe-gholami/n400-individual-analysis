@@ -1,0 +1,21 @@
+Table,File,Status,Provenance note
+Main Table 1,main_table_1.csv,reconciled_with_public_results,Counts and exact intervals match results/individual_detection.csv.
+Main Table 2,main_table_2.csv,reconciled_with_public_results,Paired task comparisons match results/paired_task_comparison.csv.
+Main Table 3,main_table_3.csv,partially_reconciled,First three methods match the public aggregate pair-sensitivity file; matched-filter values are manuscript-reported because the per-recording pair-filter output was not supplied.
+Supplementary Table S1,supplementary_table_s01.csv,manuscript_transcription,Scenario definitions transcribed from the REV4 Supplementary Information and checked against the Stage 4C specification.
+Supplementary Table S2,supplementary_table_s02.csv,reconciled_with_public_aggregate,All 224 scenario-task-method power values reconcile with the supplied Stage 4C aggregate output.
+Supplementary Table S3,supplementary_table_s03.csv,reconciled_with_public_results,Paired method comparisons match results/paired_method_comparison.csv.
+Supplementary Table S4,supplementary_table_s04.csv,manuscript_reported_not_independently_recomputed,The complete-pair matched-filter per-recording output was not included in the supplied review bundle.
+Supplementary Table S5,supplementary_table_s05.csv,reconciled_with_public_results,Fixed-window sensitivity summaries match results/window_sensitivity.csv.
+Supplementary Table S6,supplementary_table_s06.csv,reconciled_with_public_results,Zero-amplitude calibration values match results/null_calibration.csv.
+Supplementary Table S7,supplementary_table_s07.csv,partially_reconciled,Fixed-window and latency-adaptive rows are supported by results/measurement_precision.csv; combined rows are transcribed from REV4 because the per-recording SME input was not supplied.
+Supplementary Table S8,supplementary_table_s08.csv,manuscript_reported_not_independently_recomputed,The full private validation bundle and private regression-test environment were not supplied.
+Supplementary Table S9,supplementary_table_s09.csv,reconciled_with_public_results,Threshold counts and exact McNemar p-values match results/alpha_threshold_sensitivity.csv.
+Supplementary Table S10,supplementary_table_s10.csv,reconciled_with_public_results,Group temporal-shape summaries match results/waveform_template_summary.csv.
+Supplementary Table S11,supplementary_table_s11.csv,manuscript_reported_not_independently_recomputed,The 42 matched Stage 4C benchmark/M2 cache pairs needed for the detailed alignment audit were not supplied.
+Supplementary Table S12,supplementary_table_s12.csv,recomputed_from_supplied_stage5a_archive,Counts were recomputed from the supplied 168-row Stage 5A unit-model archive; no participant-level rows are included in this release table.
+Supplementary Table S13,supplementary_table_s13.csv,recomputed_from_supplied_stage5a_archive,Exact McNemar tests and within-task BH corrections were recomputed from the supplied Stage 5A unit-model archive.
+Supplementary Table S14,supplementary_table_s14.csv,manuscript_reported_not_independently_recomputed,Per-recording SME values required for this association analysis were not supplied.
+Supplementary Table S15,supplementary_table_s15.csv,recomputed_from_supplied_stage5a_archive,"The twelve exact paired comparisons, task-specific BH values, global BH values, and Bonferroni values were recomputed from the supplied Stage 5A archive."
+Supplementary Table S16,supplementary_table_s16.csv,manuscript_reported_not_independently_recomputed,Per-recording ROI waveform diagnostics required for this association analysis were not supplied.
+Supplementary Table S17,supplementary_table_s17.csv,recomputed_from_supplied_stage5a_archive,The combined-test component counts were recomputed from the supplied Stage 5A unit-model archive.

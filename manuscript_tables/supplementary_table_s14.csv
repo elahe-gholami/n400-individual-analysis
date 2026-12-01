@@ -1,0 +1,7 @@
+Task,Method,Detected / not,Median SME detected,Median SME not detected,HL shift [95% CI],Exact p,BH q
+Active semantic judgment,Fixed-window amplitude test,14/7,0.507,0.768,"-0.164 [-0.376, -0.042]",0.0200,0.1200
+Active semantic judgment,Latency-adaptive amplitude test,11/10,0.666,1.082,"-0.253 [-0.501, 0.060]",0.1145,0.1829
+Active semantic judgment,Combined permutation test,12/9,0.622,0.827,"-0.120 [-0.329, 0.094]",0.3100,0.3100
+Ignored speech,Fixed-window amplitude test,2/19,0.423,0.555,"-0.125 [-0.436, 0.027]",0.1524,0.1829
+Ignored speech,Latency-adaptive amplitude test,5/16,0.639,0.793,"-0.142 [-0.350, 0.037]",0.1297,0.1829
+Ignored speech,Combined permutation test,6/15,0.546,0.697,"-0.121 [-0.294, 0.044]",0.1317,0.1829

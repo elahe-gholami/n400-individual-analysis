@@ -1,0 +1,9 @@
+Task,Method,Raw p ≤ .05,Raw p ≤ .025,BH q ≤ .05
+Active semantic judgment,Fixed-window amplitude test,14/21,10/21,10/21
+Active semantic judgment,Latency-adaptive amplitude test,11/21,8/21,8/21
+Active semantic judgment,Combined permutation test,12/21,11/21,11/21
+Active semantic judgment,Spatiotemporal matched filter,3/21,1/21,0/21
+Ignored speech,Fixed-window amplitude test,2/21,2/21,0/21
+Ignored speech,Latency-adaptive amplitude test,5/21,5/21,2/21
+Ignored speech,Combined permutation test,6/21,4/21,0/21
+Ignored speech,Spatiotemporal matched filter,2/21,0/21,0/21

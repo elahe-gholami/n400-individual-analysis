@@ -1,0 +1,17 @@
+Scenario ID,Family,Peak µV,Center ms,Temporal σ ms,Jitter SD ms,Spatial center,Spatial width rad
+diffuse_a1p00,diffuse,1.00,400,55,0,CPz,1.2
+diffuse_a2p00,diffuse,2.00,400,55,0,CPz,1.2
+jitter40_a0p50,jitter40,0.50,400,55,40,CPz,0.5
+jitter40_a1p00,jitter40,1.00,400,55,40,CPz,0.5
+jitter40_a2p00,jitter40,2.00,400,55,40,CPz,0.5
+jitter80_a1p00,jitter80,1.00,400,55,80,CPz,0.5
+jitter80_a2p00,jitter80,2.00,400,55,80,CPz,0.5
+lateral_a0p50,lateral,0.50,400,55,0,CP2,0.5
+lateral_a1p00,lateral,1.00,400,55,0,CP2,0.5
+lateral_a2p00,lateral,2.00,400,55,0,CP2,0.5
+matched_a0p25,matched,0.25,400,55,0,CPz,0.5
+matched_a0p50,matched,0.50,400,55,0,CPz,0.5
+matched_a0p75,matched,0.75,400,55,0,CPz,0.5
+matched_a1p00,matched,1.00,400,55,0,CPz,0.5
+matched_a2p00,matched,2.00,400,55,0,CPz,0.5
+null_a0p00,Null,0.00,400,55,0,CPz,0.5

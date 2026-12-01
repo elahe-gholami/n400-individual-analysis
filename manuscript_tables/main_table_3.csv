@@ -1,0 +1,5 @@
+Method,Active semantic judgment raw,Active semantic judgment BH,Ignored raw,Ignored BH
+Fixed-window amplitude test,11/21,11/21,4/21,0/21
+Latency-adaptive amplitude test,10/21,8/21,4/21,1/21
+Combined permutation test,12/21,11/21,4/21,1/21
+Spatiotemporal matched filter,2/21,1/21,1/21,0/21

@@ -1,0 +1,7 @@
+Task,Diagnostic metric,Detected / not,Median detected,Median not detected,Median difference,Exact p,BH q (6),AUC
+Active semantic judgment,Maximum centered-template cosine (primary),3 / 18,0.260,0.201,+0.060,0.185,0.534,0.759
+Active semantic judgment,Maximum uncentered-Gaussian cosine (secondary),3 / 18,0.972,0.950,+0.022,0.534,0.534,0.630
+Active semantic judgment,Constant-component energy fraction (secondary),3 / 18,0.656,0.884,-0.228,0.412,0.534,0.333
+Ignored speech,Maximum centered-template cosine (primary),2 / 19,0.270,0.352,-0.082,0.533,0.534,0.342
+Ignored speech,Maximum uncentered-Gaussian cosine (secondary),2 / 19,0.923,0.752,+0.171,0.114,0.534,0.868
+Ignored speech,Constant-component energy fraction (secondary),2 / 19,0.803,0.683,+0.119,0.286,0.534,0.763
