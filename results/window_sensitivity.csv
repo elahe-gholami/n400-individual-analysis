@@ -1,9 +1,0 @@
-task,window_definition,n,detected,detected_after_bh,median_signed_effect_uv
-Active semantic judgment,locked11_300_500,21,14,10,-1.28789995
-Active semantic judgment,locked11_300_600,21,17,13,-1.39291927
-Active semantic judgment,paper_CzPz_395_405,21,9,6,-1.72973341
-Active semantic judgment,wide13_300_500,21,13,12,-1.28525109
-Ignored speech,locked11_300_500,21,2,0,-0.405113069
-Ignored speech,locked11_300_600,21,5,1,-0.585758856
-Ignored speech,paper_CzPz_395_405,21,3,0,-0.443449145
-Ignored speech,wide13_300_500,21,2,0,-0.282459608

@@ -1,3 +1,0 @@
-task,n_recordings,median_constant_component_energy_fraction,iqr_constant_component_energy_fraction,median_max_centered_template_cosine,median_max_uncentered_template_cosine,group_mean_difference_250_600_uv,group_constant_component_energy_fraction,group_max_centered_template_cosine,group_centered_best_center_ms,group_centered_best_sigma_ms,group_max_uncentered_template_cosine,group_uncentered_best_center_ms,group_uncentered_best_sigma_ms
-Active semantic judgment,21,0.871200904,0.232903625,0.230541932,0.947107499,-1.27295023,0.961748214,0.184031632,480,100,0.962739437,440,100
-Ignored speech,21,0.736892754,0.380553358,0.347929683,0.8210355,-0.311415345,0.779040291,0.374333503,480,100,0.957487479,480,100

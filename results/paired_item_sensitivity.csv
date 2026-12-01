@@ -1,7 +1,0 @@
-task,method,n,detected,detected_after_bh,median_pairs
-Active semantic judgment,Combined permutation test,21,12,11,154
-Active semantic judgment,Fixed-window amplitude test,21,11,11,154
-Active semantic judgment,Latency-adaptive amplitude test,21,10,8,154
-Ignored speech,Combined permutation test,21,4,1,154
-Ignored speech,Fixed-window amplitude test,21,4,0,154
-Ignored speech,Latency-adaptive amplitude test,21,4,1,154
